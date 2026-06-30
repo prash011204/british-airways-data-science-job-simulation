@@ -1,0 +1,15 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+
+# Environment files (if you ever create one)
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
